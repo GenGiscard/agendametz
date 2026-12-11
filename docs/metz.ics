@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:metz-ia-20261207-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261207T180000
 DTEND;TZID=Europe/Paris:20261207T194500
 SUMMARY:Dîner cambodgien — Angkor Wat
@@ -35,7 +35,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261207-2@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261207T183000
 DTEND;TZID=Europe/Paris:20261207T203000
 SUMMARY:Apéro cocktails — Bottle Bar
@@ -46,7 +46,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261208-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261208T173000
 DTEND;TZID=Europe/Paris:20261208T193000
 SUMMARY:Apéro jeux & arcade — Le Bonfire
@@ -57,7 +57,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261208-2@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261208T204500
 DTEND;TZID=Europe/Paris:20261208T220000
 SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
@@ -68,7 +68,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261209-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261209T183000
 DTEND;TZID=Europe/Paris:20261209T200000
 SUMMARY:Séance d'essai boxe/MMA — Fight Club Metz (à confirmer) (À CONFIRMER)
@@ -79,7 +79,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261209-2@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261209T190000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Ramen japonais — Kyôdaï Ramen
@@ -90,7 +90,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261210-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261210T193000
 DTEND;TZID=Europe/Paris:20261210T213000
 SUMMARY:Dîner pan-asiatique — Kung Pao
@@ -100,41 +100,8 @@ URL:https://www.google.com/maps/search/?api=1&query=Kung+Pao+Metz
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:metz-ia-20261210-2@gengiscard.github.io
-DTSTAMP:20261210T192407Z
-DTSTART;TZID=Europe/Paris:20261210T200000
-DTEND;TZID=Europe/Paris:20261210T220000
-SUMMARY:REST/E Théâtre Bernard-Marie Koltès Jeudi 10 décembre 2026 à 9h (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-42766.php
-URL:https://metz.fr/agenda/fiche-42766.php
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261210-3@gengiscard.github.io
-DTSTAMP:20261210T192407Z
-DTSTART;TZID=Europe/Paris:20261210T200000
-DTEND;TZID=Europe/Paris:20261210T220000
-SUMMARY:Table ronde « La honte doit changer de camp » Hôtel de Ville de Metz Jeudi 10 dé (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-42982.php
-URL:https://metz.fr/agenda/fiche-42982.php
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261210-4@gengiscard.github.io
-DTSTAMP:20261210T192407Z
-DTSTART;TZID=Europe/Paris:20261210T200000
-DTEND;TZID=Europe/Paris:20261210T220000
-SUMMARY:Conférence : La sculpture de la fin du Moyen Age Musée de La Cour d'Or Jeudi 10  (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-42567.php
-URL:https://metz.fr/agenda/fiche-42567.php
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
 UID:metz-ia-20261211-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261211T180000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:10 coureurs vont rallier le marché de Noël Metz depuis Paris pour la bonne cause
@@ -145,7 +112,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261211-2@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Concert du chœur Ad Libitum Place de la République Vendredi 11 décembre 2026 (À CONFIRMER)
@@ -156,18 +123,18 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261211-3@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
-SUMMARY:De glace et de cristal Orchestre national de Metz Grand Est L'Arsenal Jean-Marie (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-41237.php
-URL:https://metz.fr/agenda/fiche-41237.php
+SUMMARY:Cattenom\, arnaques\, rendez-vous de Noël : 7 actus de la semaine à Metz et en Mos (À CONFIRMER)
+LOCATION:Metz\, 57000 Metz
+DESCRIPTION:SCORE : 6/20\nBudget : voir article\nRepéré via tout-metz.com — recouper l'horaire sur l'article.\nhttps://tout-metz.com/7-actus-semaine-metz-moselle-11-decembre-2026-365975
+URL:https://tout-metz.com/7-actus-semaine-metz-moselle-11-decembre-2026-365975
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261211-4@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261211T203000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Karaoké BOX privatif — soirée à la japonaise
@@ -178,7 +145,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261212-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261212T200000
 DTEND;TZID=Europe/Paris:20261212T220000
 SUMMARY:Speed Dating à Metz (vérifier la date & réserver) (À CONFIRMER)
@@ -188,8 +155,30 @@ URL:https://www.lespeeddating.com/77-rencontres-metz-celibataires-57-moselle-spe
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
+UID:metz-ia-20261212-2@gengiscard.github.io
+DTSTAMP:20261211T203640Z
+DTSTART;TZID=Europe/Paris:20261212T200000
+DTEND;TZID=Europe/Paris:20261212T220000
+SUMMARY:Et puis\, une histoire imagée L'Arsenal Jean-Marie Rausch Samedi 12 décembre à 16 (À CONFIRMER)
+LOCATION:Metz (voir fiche)\, 57000 Metz
+DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-41186.php
+URL:https://metz.fr/agenda/fiche-41186.php
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261212-3@gengiscard.github.io
+DTSTAMP:20261211T203640Z
+DTSTART;TZID=Europe/Paris:20261212T200000
+DTEND;TZID=Europe/Paris:20261212T220000
+SUMMARY:FC Metz - Stade de Reims Stade Saint-Symphorien Samedi 12 décembre 2026 à 20h (À CONFIRMER)
+LOCATION:Metz (voir fiche)\, 57000 Metz
+DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-42438.php
+URL:https://metz.fr/agenda/fiche-42438.php
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
 UID:metz-ia-20261213-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261213T200000
 DTEND;TZID=Europe/Paris:20261213T221500
 SUMMARY:Ciné du soir au KLUB (VO)
@@ -200,7 +189,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261213-2@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261213T240000
 DTEND;TZID=Europe/Paris:20261213T240000
 SUMMARY:24h de Chilcano Miles : une nouvelle course format backyard arrive très bientôt 
@@ -211,7 +200,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261214-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261214T180000
 DTEND;TZID=Europe/Paris:20261214T194500
 SUMMARY:Dîner cambodgien — Angkor Wat
@@ -222,7 +211,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261214-2@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261214T183000
 DTEND;TZID=Europe/Paris:20261214T203000
 SUMMARY:Apéro cocktails — Bottle Bar
@@ -233,7 +222,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261215-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261215T173000
 DTEND;TZID=Europe/Paris:20261215T193000
 SUMMARY:Apéro jeux & arcade — Le Bonfire
@@ -244,7 +233,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261215-2@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261215T204500
 DTEND;TZID=Europe/Paris:20261215T220000
 SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
@@ -255,7 +244,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261216T183000
 DTEND;TZID=Europe/Paris:20261216T200000
 SUMMARY:Séance d'essai boxe/MMA — Fight Club Metz (à confirmer) (À CONFIRMER)
@@ -266,7 +255,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-2@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T210000
 SUMMARY:Ramen japonais — Kyôdaï Ramen
@@ -277,7 +266,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-3@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261216T200000
 DTEND;TZID=Europe/Paris:20261216T220000
 SUMMARY:Plusieurs communes de Moselle concernées par un exercice d’alerte le 16 décembre (À CONFIRMER)
@@ -288,7 +277,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261217-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261217T193000
 DTEND;TZID=Europe/Paris:20261217T213000
 SUMMARY:Dîner pan-asiatique — Kung Pao
@@ -299,7 +288,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261218-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261218T203000
 DTEND;TZID=Europe/Paris:20261218T220000
 SUMMARY:Karaoké BOX privatif — soirée à la japonaise
@@ -310,7 +299,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261219-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261219T200000
 DTEND;TZID=Europe/Paris:20261219T220000
 SUMMARY:Speed Dating à Metz (vérifier la date & réserver) (À CONFIRMER)
@@ -321,7 +310,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261220-1@gengiscard.github.io
-DTSTAMP:20261210T192407Z
+DTSTAMP:20261211T203640Z
 DTSTART;TZID=Europe/Paris:20261220T200000
 DTEND;TZID=Europe/Paris:20261220T221500
 SUMMARY:Ciné du soir au KLUB (VO)
