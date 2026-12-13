@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:metz-ia-20261207-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261207T180000
 DTEND;TZID=Europe/Paris:20261207T194500
 SUMMARY:Dîner cambodgien — Angkor Wat
@@ -35,7 +35,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261207-2@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261207T183000
 DTEND;TZID=Europe/Paris:20261207T203000
 SUMMARY:Apéro cocktails — Bottle Bar
@@ -46,7 +46,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261208-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261208T173000
 DTEND;TZID=Europe/Paris:20261208T193000
 SUMMARY:Apéro jeux & arcade — Le Bonfire
@@ -57,7 +57,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261208-2@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261208T204500
 DTEND;TZID=Europe/Paris:20261208T220000
 SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
@@ -68,7 +68,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261209-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261209T183000
 DTEND;TZID=Europe/Paris:20261209T200000
 SUMMARY:Séance d'essai boxe/MMA — Fight Club Metz (à confirmer) (À CONFIRMER)
@@ -79,7 +79,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261209-2@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261209T190000
 DTEND;TZID=Europe/Paris:20261209T210000
 SUMMARY:Ramen japonais — Kyôdaï Ramen
@@ -90,7 +90,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261210-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261210T193000
 DTEND;TZID=Europe/Paris:20261210T213000
 SUMMARY:Dîner pan-asiatique — Kung Pao
@@ -101,7 +101,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261211-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261211T203000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Karaoké BOX privatif — soirée à la japonaise
@@ -112,7 +112,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261212-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261212T200000
 DTEND;TZID=Europe/Paris:20261212T220000
 SUMMARY:Speed Dating à Metz (vérifier la date & réserver) (À CONFIRMER)
@@ -122,41 +122,8 @@ URL:https://www.lespeeddating.com/77-rencontres-metz-celibataires-57-moselle-spe
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:metz-ia-20261212-2@gengiscard.github.io
-DTSTAMP:20261212T192458Z
-DTSTART;TZID=Europe/Paris:20261212T200000
-DTEND;TZID=Europe/Paris:20261212T220000
-SUMMARY:Et puis\, une histoire imagée L'Arsenal Jean-Marie Rausch Samedi 12 décembre à 16 (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-41186.php
-URL:https://metz.fr/agenda/fiche-41186.php
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261212-3@gengiscard.github.io
-DTSTAMP:20261212T192458Z
-DTSTART;TZID=Europe/Paris:20261212T200000
-DTEND;TZID=Europe/Paris:20261212T220000
-SUMMARY:FC Metz - Stade de Reims Stade Saint-Symphorien Samedi 12 décembre 2026 à 20h (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-42438.php
-URL:https://metz.fr/agenda/fiche-42438.php
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261212-4@gengiscard.github.io
-DTSTAMP:20261212T192458Z
-DTSTART;TZID=Europe/Paris:20261212T200000
-DTEND;TZID=Europe/Paris:20261212T220000
-SUMMARY:Guihome vous détend Metz Congrès-Robert Schuman Samedi 12 décembre 2026 à 20h (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-39177.php
-URL:https://metz.fr/agenda/fiche-39177.php
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
 UID:metz-ia-20261213-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261213T200000
 DTEND;TZID=Europe/Paris:20261213T221500
 SUMMARY:Ciné du soir au KLUB (VO)
@@ -167,7 +134,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261213-2@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261213T200000
 DTEND;TZID=Europe/Paris:20261213T220000
 SUMMARY:Concerts de Noël 2026 L'Arsenal Jean-Marie Rausch Samedi 12 et dimanche 13 décem (À CONFIRMER)
@@ -178,18 +145,18 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261213-3@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261213T200000
 DTEND;TZID=Europe/Paris:20261213T220000
-SUMMARY:Hugues Aufray Metz Congrès-Robert Schuman Dimanche 13 décembre 2026 à 20h00 (À CONFIRMER)
+SUMMARY:Concert de l'Avent Cathédrale Saint-Étienne Dimanche 13 décembre à 16h (À CONFIRMER)
 LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-42453.php
-URL:https://metz.fr/agenda/fiche-42453.php
+DESCRIPTION:SCORE : 7/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-42987.php
+URL:https://metz.fr/agenda/fiche-42987.php
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261213-4@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261213T240000
 DTEND;TZID=Europe/Paris:20261213T240000
 SUMMARY:24h de Chilcano Miles : une nouvelle course format backyard arrive très bientôt 
@@ -200,7 +167,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261214-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261214T180000
 DTEND;TZID=Europe/Paris:20261214T194500
 SUMMARY:Dîner cambodgien — Angkor Wat
@@ -211,7 +178,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261214-2@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261214T183000
 DTEND;TZID=Europe/Paris:20261214T203000
 SUMMARY:Apéro cocktails — Bottle Bar
@@ -222,7 +189,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261214-3@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261214T200000
 DTEND;TZID=Europe/Paris:20261214T220000
 SUMMARY:Il y a 25 ans\, les premiers euro-kits étaient vendus en France (À CONFIRMER)
@@ -233,7 +200,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261215-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261215T173000
 DTEND;TZID=Europe/Paris:20261215T193000
 SUMMARY:Apéro jeux & arcade — Le Bonfire
@@ -244,7 +211,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261215-2@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261215T204500
 DTEND;TZID=Europe/Paris:20261215T220000
 SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
@@ -255,7 +222,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261216T183000
 DTEND;TZID=Europe/Paris:20261216T200000
 SUMMARY:Séance d'essai boxe/MMA — Fight Club Metz (à confirmer) (À CONFIRMER)
@@ -266,7 +233,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-2@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T210000
 SUMMARY:Ramen japonais — Kyôdaï Ramen
@@ -277,7 +244,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-3@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261216T200000
 DTEND;TZID=Europe/Paris:20261216T220000
 SUMMARY:Plusieurs communes de Moselle concernées par un exercice d’alerte le 16 décembre (À CONFIRMER)
@@ -287,8 +254,19 @@ URL:https://tout-metz.com/plusieurs-communes-moselle-concernees-exercice-alerte-
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
+UID:metz-ia-20261216-4@gengiscard.github.io
+DTSTAMP:20261213T185552Z
+DTSTART;TZID=Europe/Paris:20261216T200000
+DTEND;TZID=Europe/Paris:20261216T220000
+SUMMARY:Le Magnificat de Bach\, Insula orchestra\, accentus L'Arsenal Jean-Marie Rausch Me (À CONFIRMER)
+LOCATION:Metz (voir fiche)\, 57000 Metz
+DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-41264.php
+URL:https://metz.fr/agenda/fiche-41264.php
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
 UID:metz-ia-20261217-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261217T193000
 DTEND;TZID=Europe/Paris:20261217T213000
 SUMMARY:Dîner pan-asiatique — Kung Pao
@@ -299,7 +277,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261218-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261218T203000
 DTEND;TZID=Europe/Paris:20261218T220000
 SUMMARY:Karaoké BOX privatif — soirée à la japonaise
@@ -310,7 +288,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261219-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261219T200000
 DTEND;TZID=Europe/Paris:20261219T220000
 SUMMARY:Speed Dating à Metz (vérifier la date & réserver) (À CONFIRMER)
@@ -321,7 +299,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261220-1@gengiscard.github.io
-DTSTAMP:20261212T192458Z
+DTSTAMP:20261213T185552Z
 DTSTART;TZID=Europe/Paris:20261220T200000
 DTEND;TZID=Europe/Paris:20261220T221500
 SUMMARY:Ciné du soir au KLUB (VO)
