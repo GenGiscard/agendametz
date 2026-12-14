@@ -23,151 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:metz-ia-20261207-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261207T180000
-DTEND;TZID=Europe/Paris:20261207T194500
-SUMMARY:Dîner cambodgien — Angkor Wat
-LOCATION:Angkor Wat Bubble Tea\, 12 Rue Goussaud\, 57000 Metz
-DESCRIPTION:SCORE : 12/20\nBudget : ~15-20€\nFamilial\, 4\,9/5 (279 avis) — attention ferme à 20h.\nhttps://www.google.com/maps/search/?api=1&query=Angkor+Wat+Bubble+Tea+Metz
-URL:https://www.google.com/maps/search/?api=1&query=Angkor+Wat+Bubble+Tea+Metz
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261207-2@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261207T183000
-DTEND;TZID=Europe/Paris:20261207T203000
-SUMMARY:Apéro cocktails — Bottle Bar
-LOCATION:Bottle Bar\, 11 Rue du Faisan\, 57000 Metz
-DESCRIPTION:SCORE : 17/20\nBudget : ~10-20€\nBar à vins & cocktails réputé pour son ambiance conviviale (4\,8/5).\nhttps://www.google.com/maps/search/?api=1&query=Bottle+Bar+Metz
-URL:https://www.google.com/maps/search/?api=1&query=Bottle+Bar+Metz
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261208-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261208T173000
-DTEND;TZID=Europe/Paris:20261208T193000
-SUMMARY:Apéro jeux & arcade — Le Bonfire
-LOCATION:Le Bonfire\, 7 bis Rue Sainte-Marie\, 57000 Metz
-DESCRIPTION:SCORE : 17/20\nBudget : ~10-15€\nBar-arcade en centre-ville\, bornes et jeux : brise-glace naturel.\nhttps://www.google.com/maps/search/?api=1&query=Le+Bonfire+Metz
-URL:https://www.google.com/maps/search/?api=1&query=Le+Bonfire+Metz
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261208-2@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261208T204500
-DTEND;TZID=Europe/Paris:20261208T220000
-SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
-LOCATION:Moyen Pont / Temple Neuf\, Île du Petit-Saulcy\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : GRATUIT\nLe spot photo le plus iconique de Metz au coucher du soleil.\nhttps://www.tourisme-metz.com/fr
-URL:https://www.tourisme-metz.com/fr
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261209-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261209T183000
-DTEND;TZID=Europe/Paris:20261209T200000
-SUMMARY:Séance d'essai boxe/MMA — Fight Club Metz (à confirmer) (À CONFIRMER)
-LOCATION:Fight Club Metz\, Gymnase Cosec\, 11 Rue du Dauphiné\, 57070 Metz-Borny (≈3\,5 km)
-DESCRIPTION:SCORE : 12/20\nBudget : Essai gratuit\nClub 5/5\, lun/mer soir. Appeler avant (horaires d'été) : 06 74 23 48 09.\nhttps://www.google.com/maps/search/?api=1&query=Fight+Club+Metz+Borny
-URL:https://www.google.com/maps/search/?api=1&query=Fight+Club+Metz+Borny
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261209-2@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261209T190000
-DTEND;TZID=Europe/Paris:20261209T210000
-SUMMARY:Ramen japonais — Kyôdaï Ramen
-LOCATION:Kyôdaï Ramen\, 9 Rue Sainte-Marie\, 57000 Metz
-DESCRIPTION:SCORE : 12/20\nBudget : ~15-20€\nMeilleur ramen de Metz (4\,7/5\, 812 avis)\, nouilles maison. Réserver : 03 87 76 21 98.\nhttps://www.google.com/maps/search/?api=1&query=Ky%C3%B4da%C3%AF+Ramen+Metz
-URL:https://www.google.com/maps/search/?api=1&query=Ky%C3%B4da%C3%AF+Ramen+Metz
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261210-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261210T193000
-DTEND;TZID=Europe/Paris:20261210T213000
-SUMMARY:Dîner pan-asiatique — Kung Pao
-LOCATION:Kung Pao\, 43 Rue de la Tête d'Or\, 57000 Metz
-DESCRIPTION:SCORE : 12/20\nBudget : ~15-25€\n4\,8/5 (262 avis)\, donburi/poke/tempura\, ouvert le dimanche soir.\nhttps://www.google.com/maps/search/?api=1&query=Kung+Pao+Metz
-URL:https://www.google.com/maps/search/?api=1&query=Kung+Pao+Metz
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261211-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261211T203000
-DTEND;TZID=Europe/Paris:20261211T220000
-SUMMARY:Karaoké BOX privatif — soirée à la japonaise
-LOCATION:Karaoké BOX Privatif\, 12 Rue Gambetta\, 57000 Metz
-DESCRIPTION:SCORE : 20/20\nBudget : ~10-15€/pers/h\nBox privatif façon Japon (4\,9/5). Réserver : 03 56 67 82 30.\nhttps://www.google.com/maps/search/?api=1&query=Karaok%C3%A9+BOX+Privatif+Metz
-URL:https://www.google.com/maps/search/?api=1&query=Karaok%C3%A9+BOX+Privatif+Metz
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261212-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261212T200000
-DTEND;TZID=Europe/Paris:20261212T220000
-SUMMARY:Speed Dating à Metz (vérifier la date & réserver) (À CONFIRMER)
-LOCATION:Bar lounge du centre (communiqué aux inscrits)\, 57000 Metz
-DESCRIPTION:SCORE : 20/20\nBudget : ~20-30€\nSoirées régulières par tranches d'âge — consulter l'agenda du site et s'inscrire.\nhttps://www.lespeeddating.com/77-rencontres-metz-celibataires-57-moselle-speeddating-57000
-URL:https://www.lespeeddating.com/77-rencontres-metz-celibataires-57-moselle-speeddating-57000
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261213-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261213T200000
-DTEND;TZID=Europe/Paris:20261213T221500
-SUMMARY:Ciné du soir au KLUB (VO)
-LOCATION:Cinéma KLUB\, 5 Rue Fabert\, 57000 Metz
-DESCRIPTION:SCORE : 9/20\nBudget : ~8-10€\nCinéma de centre-ville\, VO/VOST — vérifier la séance du jour.\nhttps://www.google.com/maps/search/?api=1&query=Cin%C3%A9ma+Klub+Metz
-URL:https://www.google.com/maps/search/?api=1&query=Cin%C3%A9ma+Klub+Metz
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261213-2@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261213T200000
-DTEND;TZID=Europe/Paris:20261213T220000
-SUMMARY:Concerts de Noël 2026 L'Arsenal Jean-Marie Rausch Samedi 12 et dimanche 13 décem (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 7/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-42628.php
-URL:https://metz.fr/agenda/fiche-42628.php
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261213-3@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261213T200000
-DTEND;TZID=Europe/Paris:20261213T220000
-SUMMARY:Concert de l'Avent Cathédrale Saint-Étienne Dimanche 13 décembre à 16h (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 7/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-42987.php
-URL:https://metz.fr/agenda/fiche-42987.php
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261213-4@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261213T240000
-DTEND;TZID=Europe/Paris:20261213T240000
-SUMMARY:24h de Chilcano Miles : une nouvelle course format backyard arrive très bientôt 
-LOCATION:Metz\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir article\nRepéré via tout-metz.com — recouper l'horaire sur l'article.\nhttps://tout-metz.com/24h-chilcano-miles-nouvelle-course-format-backyard-bientot-moselle-2026-425487
-URL:https://tout-metz.com/24h-chilcano-miles-nouvelle-course-format-backyard-bientot-moselle-2026-425487
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
 UID:metz-ia-20261214-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261214T180000
 DTEND;TZID=Europe/Paris:20261214T194500
 SUMMARY:Dîner cambodgien — Angkor Wat
@@ -178,7 +35,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261214-2@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261214T183000
 DTEND;TZID=Europe/Paris:20261214T203000
 SUMMARY:Apéro cocktails — Bottle Bar
@@ -189,7 +46,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261214-3@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261214T200000
 DTEND;TZID=Europe/Paris:20261214T220000
 SUMMARY:Il y a 25 ans\, les premiers euro-kits étaient vendus en France (À CONFIRMER)
@@ -199,8 +56,19 @@ URL:https://tout-metz.com/25-ans-premiers-euro-kits-etaient-vendus-france-2026-8
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
+UID:metz-ia-20261214-4@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261214T200000
+DTEND;TZID=Europe/Paris:20261214T220000
+SUMMARY:Violoncelle Conservatoire de Metz Lundi 14 décembre 2026 de 19h à 20h (À CONFIRMER)
+LOCATION:Metz (voir fiche)\, 57000 Metz
+DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-43039.php
+URL:https://metz.fr/agenda/fiche-43039.php
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
 UID:metz-ia-20261215-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261215T173000
 DTEND;TZID=Europe/Paris:20261215T193000
 SUMMARY:Apéro jeux & arcade — Le Bonfire
@@ -211,18 +79,18 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261215-2@gengiscard.github.io
-DTSTAMP:20261213T185552Z
-DTSTART;TZID=Europe/Paris:20261215T204500
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261215T200000
 DTEND;TZID=Europe/Paris:20261215T220000
-SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
-LOCATION:Moyen Pont / Temple Neuf\, Île du Petit-Saulcy\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : GRATUIT\nLe spot photo le plus iconique de Metz au coucher du soleil.\nhttps://www.tourisme-metz.com/fr
-URL:https://www.tourisme-metz.com/fr
+SUMMARY:Trompette Conservatoire de Metz Mardi 15 décembre 2026 de 17h30 à 19h30 (À CONFIRMER)
+LOCATION:Metz (voir fiche)\, 57000 Metz
+DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-43040.php
+URL:https://metz.fr/agenda/fiche-43040.php
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261216T183000
 DTEND;TZID=Europe/Paris:20261216T200000
 SUMMARY:Séance d'essai boxe/MMA — Fight Club Metz (à confirmer) (À CONFIRMER)
@@ -233,7 +101,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-2@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T210000
 SUMMARY:Ramen japonais — Kyôdaï Ramen
@@ -244,7 +112,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-3@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261216T200000
 DTEND;TZID=Europe/Paris:20261216T220000
 SUMMARY:Plusieurs communes de Moselle concernées par un exercice d’alerte le 16 décembre (À CONFIRMER)
@@ -255,7 +123,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-4@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261216T200000
 DTEND;TZID=Europe/Paris:20261216T220000
 SUMMARY:Le Magnificat de Bach\, Insula orchestra\, accentus L'Arsenal Jean-Marie Rausch Me (À CONFIRMER)
@@ -266,7 +134,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261217-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261217T193000
 DTEND;TZID=Europe/Paris:20261217T213000
 SUMMARY:Dîner pan-asiatique — Kung Pao
@@ -276,8 +144,19 @@ URL:https://www.google.com/maps/search/?api=1&query=Kung+Pao+Metz
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
+UID:metz-ia-20261217-2@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261217T204500
+DTEND;TZID=Europe/Paris:20261217T220000
+SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
+LOCATION:Moyen Pont / Temple Neuf\, Île du Petit-Saulcy\, 57000 Metz
+DESCRIPTION:SCORE : 6/20\nBudget : GRATUIT\nLe spot photo le plus iconique de Metz au coucher du soleil.\nhttps://www.tourisme-metz.com/fr
+URL:https://www.tourisme-metz.com/fr
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
 UID:metz-ia-20261218-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261218T203000
 DTEND;TZID=Europe/Paris:20261218T220000
 SUMMARY:Karaoké BOX privatif — soirée à la japonaise
@@ -288,7 +167,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261219-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261219T200000
 DTEND;TZID=Europe/Paris:20261219T220000
 SUMMARY:Speed Dating à Metz (vérifier la date & réserver) (À CONFIRMER)
@@ -299,9 +178,119 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261220-1@gengiscard.github.io
-DTSTAMP:20261213T185552Z
+DTSTAMP:20261214T203550Z
 DTSTART;TZID=Europe/Paris:20261220T200000
 DTEND;TZID=Europe/Paris:20261220T221500
+SUMMARY:Ciné du soir au KLUB (VO)
+LOCATION:Cinéma KLUB\, 5 Rue Fabert\, 57000 Metz
+DESCRIPTION:SCORE : 9/20\nBudget : ~8-10€\nCinéma de centre-ville\, VO/VOST — vérifier la séance du jour.\nhttps://www.google.com/maps/search/?api=1&query=Cin%C3%A9ma+Klub+Metz
+URL:https://www.google.com/maps/search/?api=1&query=Cin%C3%A9ma+Klub+Metz
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261221-1@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261221T180000
+DTEND;TZID=Europe/Paris:20261221T194500
+SUMMARY:Dîner cambodgien — Angkor Wat
+LOCATION:Angkor Wat Bubble Tea\, 12 Rue Goussaud\, 57000 Metz
+DESCRIPTION:SCORE : 12/20\nBudget : ~15-20€\nFamilial\, 4\,9/5 (279 avis) — attention ferme à 20h.\nhttps://www.google.com/maps/search/?api=1&query=Angkor+Wat+Bubble+Tea+Metz
+URL:https://www.google.com/maps/search/?api=1&query=Angkor+Wat+Bubble+Tea+Metz
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261221-2@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261221T183000
+DTEND;TZID=Europe/Paris:20261221T203000
+SUMMARY:Apéro cocktails — Bottle Bar
+LOCATION:Bottle Bar\, 11 Rue du Faisan\, 57000 Metz
+DESCRIPTION:SCORE : 17/20\nBudget : ~10-20€\nBar à vins & cocktails réputé pour son ambiance conviviale (4\,8/5).\nhttps://www.google.com/maps/search/?api=1&query=Bottle+Bar+Metz
+URL:https://www.google.com/maps/search/?api=1&query=Bottle+Bar+Metz
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261222-1@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261222T173000
+DTEND;TZID=Europe/Paris:20261222T193000
+SUMMARY:Apéro jeux & arcade — Le Bonfire
+LOCATION:Le Bonfire\, 7 bis Rue Sainte-Marie\, 57000 Metz
+DESCRIPTION:SCORE : 17/20\nBudget : ~10-15€\nBar-arcade en centre-ville\, bornes et jeux : brise-glace naturel.\nhttps://www.google.com/maps/search/?api=1&query=Le+Bonfire+Metz
+URL:https://www.google.com/maps/search/?api=1&query=Le+Bonfire+Metz
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261222-2@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261222T204500
+DTEND;TZID=Europe/Paris:20261222T220000
+SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
+LOCATION:Moyen Pont / Temple Neuf\, Île du Petit-Saulcy\, 57000 Metz
+DESCRIPTION:SCORE : 6/20\nBudget : GRATUIT\nLe spot photo le plus iconique de Metz au coucher du soleil.\nhttps://www.tourisme-metz.com/fr
+URL:https://www.tourisme-metz.com/fr
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261223-1@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261223T183000
+DTEND;TZID=Europe/Paris:20261223T200000
+SUMMARY:Séance d'essai boxe/MMA — Fight Club Metz (à confirmer) (À CONFIRMER)
+LOCATION:Fight Club Metz\, Gymnase Cosec\, 11 Rue du Dauphiné\, 57070 Metz-Borny (≈3\,5 km)
+DESCRIPTION:SCORE : 12/20\nBudget : Essai gratuit\nClub 5/5\, lun/mer soir. Appeler avant (horaires d'été) : 06 74 23 48 09.\nhttps://www.google.com/maps/search/?api=1&query=Fight+Club+Metz+Borny
+URL:https://www.google.com/maps/search/?api=1&query=Fight+Club+Metz+Borny
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261223-2@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261223T190000
+DTEND;TZID=Europe/Paris:20261223T210000
+SUMMARY:Ramen japonais — Kyôdaï Ramen
+LOCATION:Kyôdaï Ramen\, 9 Rue Sainte-Marie\, 57000 Metz
+DESCRIPTION:SCORE : 12/20\nBudget : ~15-20€\nMeilleur ramen de Metz (4\,7/5\, 812 avis)\, nouilles maison. Réserver : 03 87 76 21 98.\nhttps://www.google.com/maps/search/?api=1&query=Ky%C3%B4da%C3%AF+Ramen+Metz
+URL:https://www.google.com/maps/search/?api=1&query=Ky%C3%B4da%C3%AF+Ramen+Metz
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261224-1@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261224T193000
+DTEND;TZID=Europe/Paris:20261224T213000
+SUMMARY:Dîner pan-asiatique — Kung Pao
+LOCATION:Kung Pao\, 43 Rue de la Tête d'Or\, 57000 Metz
+DESCRIPTION:SCORE : 12/20\nBudget : ~15-25€\n4\,8/5 (262 avis)\, donburi/poke/tempura\, ouvert le dimanche soir.\nhttps://www.google.com/maps/search/?api=1&query=Kung+Pao+Metz
+URL:https://www.google.com/maps/search/?api=1&query=Kung+Pao+Metz
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261225-1@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261225T203000
+DTEND;TZID=Europe/Paris:20261225T220000
+SUMMARY:Karaoké BOX privatif — soirée à la japonaise
+LOCATION:Karaoké BOX Privatif\, 12 Rue Gambetta\, 57000 Metz
+DESCRIPTION:SCORE : 20/20\nBudget : ~10-15€/pers/h\nBox privatif façon Japon (4\,9/5). Réserver : 03 56 67 82 30.\nhttps://www.google.com/maps/search/?api=1&query=Karaok%C3%A9+BOX+Privatif+Metz
+URL:https://www.google.com/maps/search/?api=1&query=Karaok%C3%A9+BOX+Privatif+Metz
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261226-1@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261226T200000
+DTEND;TZID=Europe/Paris:20261226T220000
+SUMMARY:Speed Dating à Metz (vérifier la date & réserver) (À CONFIRMER)
+LOCATION:Bar lounge du centre (communiqué aux inscrits)\, 57000 Metz
+DESCRIPTION:SCORE : 20/20\nBudget : ~20-30€\nSoirées régulières par tranches d'âge — consulter l'agenda du site et s'inscrire.\nhttps://www.lespeeddating.com/77-rencontres-metz-celibataires-57-moselle-speeddating-57000
+URL:https://www.lespeeddating.com/77-rencontres-metz-celibataires-57-moselle-speeddating-57000
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261227-1@gengiscard.github.io
+DTSTAMP:20261214T203550Z
+DTSTART;TZID=Europe/Paris:20261227T200000
+DTEND;TZID=Europe/Paris:20261227T221500
 SUMMARY:Ciné du soir au KLUB (VO)
 LOCATION:Cinéma KLUB\, 5 Rue Fabert\, 57000 Metz
 DESCRIPTION:SCORE : 9/20\nBudget : ~8-10€\nCinéma de centre-ville\, VO/VOST — vérifier la séance du jour.\nhttps://www.google.com/maps/search/?api=1&query=Cin%C3%A9ma+Klub+Metz
