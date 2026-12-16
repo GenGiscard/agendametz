@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:metz-ia-20261214-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261214T180000
 DTEND;TZID=Europe/Paris:20261214T194500
 SUMMARY:Dîner cambodgien — Angkor Wat
@@ -35,7 +35,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261214-2@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261214T183000
 DTEND;TZID=Europe/Paris:20261214T203000
 SUMMARY:Apéro cocktails — Bottle Bar
@@ -45,30 +45,8 @@ URL:https://www.google.com/maps/search/?api=1&query=Bottle+Bar+Metz
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:metz-ia-20261214-3@gengiscard.github.io
-DTSTAMP:20261214T203550Z
-DTSTART;TZID=Europe/Paris:20261214T200000
-DTEND;TZID=Europe/Paris:20261214T220000
-SUMMARY:Il y a 25 ans\, les premiers euro-kits étaient vendus en France (À CONFIRMER)
-LOCATION:Metz\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir article\nRepéré via tout-metz.com — recouper l'horaire sur l'article.\nhttps://tout-metz.com/25-ans-premiers-euro-kits-etaient-vendus-france-2026-842597
-URL:https://tout-metz.com/25-ans-premiers-euro-kits-etaient-vendus-france-2026-842597
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:metz-ia-20261214-4@gengiscard.github.io
-DTSTAMP:20261214T203550Z
-DTSTART;TZID=Europe/Paris:20261214T200000
-DTEND;TZID=Europe/Paris:20261214T220000
-SUMMARY:Violoncelle Conservatoire de Metz Lundi 14 décembre 2026 de 19h à 20h (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-43039.php
-URL:https://metz.fr/agenda/fiche-43039.php
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
 UID:metz-ia-20261215-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261215T173000
 DTEND;TZID=Europe/Paris:20261215T193000
 SUMMARY:Apéro jeux & arcade — Le Bonfire
@@ -79,18 +57,18 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261215-2@gengiscard.github.io
-DTSTAMP:20261214T203550Z
-DTSTART;TZID=Europe/Paris:20261215T200000
+DTSTAMP:20261216T000819Z
+DTSTART;TZID=Europe/Paris:20261215T204500
 DTEND;TZID=Europe/Paris:20261215T220000
-SUMMARY:Trompette Conservatoire de Metz Mardi 15 décembre 2026 de 17h30 à 19h30 (À CONFIRMER)
-LOCATION:Metz (voir fiche)\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-43040.php
-URL:https://metz.fr/agenda/fiche-43040.php
+SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
+LOCATION:Moyen Pont / Temple Neuf\, Île du Petit-Saulcy\, 57000 Metz
+DESCRIPTION:SCORE : 6/20\nBudget : GRATUIT\nLe spot photo le plus iconique de Metz au coucher du soleil.\nhttps://www.tourisme-metz.com/fr
+URL:https://www.tourisme-metz.com/fr
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261216T183000
 DTEND;TZID=Europe/Paris:20261216T200000
 SUMMARY:Séance d'essai boxe/MMA — Fight Club Metz (à confirmer) (À CONFIRMER)
@@ -101,7 +79,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-2@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261216T190000
 DTEND;TZID=Europe/Paris:20261216T210000
 SUMMARY:Ramen japonais — Kyôdaï Ramen
@@ -112,7 +90,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-3@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261216T200000
 DTEND;TZID=Europe/Paris:20261216T220000
 SUMMARY:Plusieurs communes de Moselle concernées par un exercice d’alerte le 16 décembre (À CONFIRMER)
@@ -123,7 +101,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261216-4@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261216T200000
 DTEND;TZID=Europe/Paris:20261216T220000
 SUMMARY:Le Magnificat de Bach\, Insula orchestra\, accentus L'Arsenal Jean-Marie Rausch Me (À CONFIRMER)
@@ -134,7 +112,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261217-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261217T193000
 DTEND;TZID=Europe/Paris:20261217T213000
 SUMMARY:Dîner pan-asiatique — Kung Pao
@@ -145,18 +123,18 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261217-2@gengiscard.github.io
-DTSTAMP:20261214T203550Z
-DTSTART;TZID=Europe/Paris:20261217T204500
+DTSTAMP:20261216T000819Z
+DTSTART;TZID=Europe/Paris:20261217T200000
 DTEND;TZID=Europe/Paris:20261217T220000
-SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
-LOCATION:Moyen Pont / Temple Neuf\, Île du Petit-Saulcy\, 57000 Metz
-DESCRIPTION:SCORE : 6/20\nBudget : GRATUIT\nLe spot photo le plus iconique de Metz au coucher du soleil.\nhttps://www.tourisme-metz.com/fr
-URL:https://www.tourisme-metz.com/fr
+SUMMARY:Figures de l’arte povera Le Centre Pompidou-Metz Jeudi 17 décembre à 18h30 (À CONFIRMER)
+LOCATION:Metz (voir fiche)\, 57000 Metz
+DESCRIPTION:SCORE : 6/20\nBudget : voir fiche\nÉvénement daté repéré sur l'agenda officiel metz.fr.\nhttps://metz.fr/agenda/fiche-41711.php
+URL:https://metz.fr/agenda/fiche-41711.php
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261218-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261218T203000
 DTEND;TZID=Europe/Paris:20261218T220000
 SUMMARY:Karaoké BOX privatif — soirée à la japonaise
@@ -167,7 +145,18 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261219-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
+DTSTART;TZID=Europe/Paris:20261219T143000
+DTEND;TZID=Europe/Paris:20261219T220000
+SUMMARY:Miss France 2027 fera sa première sortie officielle en Moselle le 19 décembre
+LOCATION:Metz\, 57000 Metz
+DESCRIPTION:SCORE : 7/20\nBudget : voir article\nRepéré via tout-metz.com — recouper l'horaire sur l'article.\nhttps://tout-metz.com/miss-france-2027-fera-premiere-sortie-officielle-moselle-19-decembre-2026-841259
+URL:https://tout-metz.com/miss-france-2027-fera-premiere-sortie-officielle-moselle-19-decembre-2026-841259
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:metz-ia-20261219-2@gengiscard.github.io
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261219T200000
 DTEND;TZID=Europe/Paris:20261219T220000
 SUMMARY:Speed Dating à Metz (vérifier la date & réserver) (À CONFIRMER)
@@ -178,7 +167,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261220-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261220T200000
 DTEND;TZID=Europe/Paris:20261220T221500
 SUMMARY:Ciné du soir au KLUB (VO)
@@ -189,7 +178,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261221-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261221T180000
 DTEND;TZID=Europe/Paris:20261221T194500
 SUMMARY:Dîner cambodgien — Angkor Wat
@@ -200,7 +189,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261221-2@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261221T183000
 DTEND;TZID=Europe/Paris:20261221T203000
 SUMMARY:Apéro cocktails — Bottle Bar
@@ -211,7 +200,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261222-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261222T173000
 DTEND;TZID=Europe/Paris:20261222T193000
 SUMMARY:Apéro jeux & arcade — Le Bonfire
@@ -222,7 +211,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261222-2@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261222T204500
 DTEND;TZID=Europe/Paris:20261222T220000
 SUMMARY:Shooting golden hour — Moyen Pont & Temple Neuf
@@ -233,7 +222,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261223-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261223T183000
 DTEND;TZID=Europe/Paris:20261223T200000
 SUMMARY:Séance d'essai boxe/MMA — Fight Club Metz (à confirmer) (À CONFIRMER)
@@ -244,7 +233,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261223-2@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261223T190000
 DTEND;TZID=Europe/Paris:20261223T210000
 SUMMARY:Ramen japonais — Kyôdaï Ramen
@@ -255,7 +244,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261224-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261224T193000
 DTEND;TZID=Europe/Paris:20261224T213000
 SUMMARY:Dîner pan-asiatique — Kung Pao
@@ -266,7 +255,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261225-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261225T203000
 DTEND;TZID=Europe/Paris:20261225T220000
 SUMMARY:Karaoké BOX privatif — soirée à la japonaise
@@ -277,7 +266,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261226-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261226T200000
 DTEND;TZID=Europe/Paris:20261226T220000
 SUMMARY:Speed Dating à Metz (vérifier la date & réserver) (À CONFIRMER)
@@ -288,7 +277,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:metz-ia-20261227-1@gengiscard.github.io
-DTSTAMP:20261214T203550Z
+DTSTAMP:20261216T000819Z
 DTSTART;TZID=Europe/Paris:20261227T200000
 DTEND;TZID=Europe/Paris:20261227T221500
 SUMMARY:Ciné du soir au KLUB (VO)
